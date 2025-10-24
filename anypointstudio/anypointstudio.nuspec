@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>anypointstudio</id>
+    <version>7.22.0.1</version>
+    <packageSourceUrl>https://github.com/sachin-vcs/anypointstudio-packaging</packageSourceUrl>
+    <owners>MuleSoft Community</owners>
+    <title>Anypoint Studio</title>
+    <authors>MuleSoft, a Salesforce company</authors>
+    <projectUrl>https://www.mulesoft.com/platform/studio</projectUrl>
+    <iconUrl>https://www.salesforce.com/news/wp-content/uploads/sites/3/2023/09/MuleSoft-From-Salesforce-Logo-RGB.png</iconUrl>
+    <copyright>Copyright © MuleSoft, LLC</copyright>
+    <licenseUrl>https://www.salesforce.com/company/legal/</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://docs.mulesoft.com/studio/</docsUrl>
+    <bugTrackerUrl>https://help.mulesoft.com/</bugTrackerUrl>
+    <tags>anypoint studio mulesoft ide integration development eclipse api admin</tags>
+    <summary>Eclipse-based IDE for designing and testing Mule applications</summary>
+    <description><![CDATA[# Anypoint Studio
+
+Anypoint Studio is MuleSoft's Eclipse-based integration development environment for designing and testing Mule applications. It provides a visual drag-and-drop interface for building integrations and APIs.
+
+## Features
+
+- **Visual Design Environment**: Drag-and-drop interface for building Mule applications
+- **DataWeave Transformation**: Built-in transformation language for data mapping
+- **API Design**: Integrated RAML and OAS (OpenAPI Specification) editor
+- **Debugging**: Step-through debugging with breakpoints
+- **Testing**: Built-in MUnit testing framework
+- **Connectivity**: 300+ pre-built connectors to SaaS and enterprise applications
+- **Maven Integration**: Built-in Maven support for dependency management
+- **Runtime Management**: Test locally with embedded Mule runtime
+
+## System Requirements
+
+- **Operating System**: Windows 10 or later (64-bit)
+- **Java**: JDK 8 or JDK 11 required (must be installed separately)
+- **Memory**: Minimum 4GB RAM (8GB recommended)
+- **Disk Space**: 2GB free disk space
+
+## Notes
+
+- Java JDK 8 or 11 must be installed before running Anypoint Studio
+- The first launch may take several minutes while the workspace initializes
+- Default workspace location: `%USERPROFILE%\AnypointStudio\workspace`
+
+## Documentation
+
+For comprehensive documentation, visit: https://docs.mulesoft.com/studio/
+]]></description>
+    <releaseNotes>https://docs.mulesoft.com/release-notes/studio/anypoint-studio-7.22.0-with-4.10-runtime-release-notes</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
+
